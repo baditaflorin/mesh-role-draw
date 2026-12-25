@@ -1,10 +1,10 @@
-# **APP_NAME**
+# mesh-role-draw
 
 [![pages](https://img.shields.io/badge/live-baditaflorin.github.io%2Fmesh--role--draw-a84f62)](https://baditaflorin.github.io/mesh-role-draw/)
 [![version](https://img.shields.io/badge/version-0.1.0-blue)](https://github.com/baditaflorin/mesh-role-draw/blob/main/package.json)
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 
-> **DESCRIPTION**
+> A first-claim role picker for a small group. The room writes its own list of roles.
 
 **Live → https://baditaflorin.github.io/mesh-role-draw/**
 
